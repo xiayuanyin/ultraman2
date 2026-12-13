@@ -1,9 +1,5 @@
 # 赛罗 · 光之冒险
 
-## 许可
-
-本仓库原创源代码采用 MIT 许可证，详见 [LICENSE](LICENSE)。该许可证不涵盖赛罗、奥特曼系列或其他第三方知识产权相关的名称、角色形象、设计与素材。第三方资源按其随附许可证使用，说明见 [素材来源](assets/README.md)。
-
 Godot 4.7 本地单人动作游戏。打开 `project.godot` 后按 F5，或在 macOS 上运行 `./start.sh`。首次启动会导入素材，无需联网。可以用 `GODOT_BIN` 指定其他 Godot 4.7 安装。
 
 默认进入《星门回响》。用方向键或手柄十字键选择伙伴、小绝招和必杀技。选人后会自动装备推荐组合，按回车或 A 出发。选单底行可切换到试招场，在那里可以先练弹簧虾和风箱鲸的招式。
@@ -81,3 +77,9 @@ Windows 版沿用同一套键位。导出后可用实体手柄检查移动、连
 可用 `./start.sh res://Main.tscn` 进入原版三关，复现连招、受击和手柄回归测试使用的场景。
 
 `scripts/Moves.gd` 定义接触帧和招式参数，`scripts/FighterRig.gd` 定义骨骼、护甲几何和关键姿势，`scripts/CombatEffects.gd` 绘制接触火花、刀迹、水晶和星门，`scripts/AdventureHUD.gd` 负责按键提示、星星收集动画和结算界面。
+
+## 许可
+
+[MIT 许可证](LICENSE) 仅适用于本项目的原创源代码。游戏素材以及赛罗、奥特曼系列等第三方的名称、角色形象和设计均不在 MIT 授权范围内。
+
+Kenney 音效和特效纹理采用 CC0，界面字体采用 SIL Open Font License 1.1。详见[素材来源及随附许可](assets/README.md)。
